@@ -2,8 +2,9 @@
 
 A menu-driven Java console application for adding, viewing, searching, updating, and deleting patient records.
 
-## 🔗 Repository & Quick Links
+## 🚀 Live Demo & Repository
 
+- **Live URL:** https://sakthi1848.github.io/Hospital-Management-System-using-oops-in-Java/
 - **Repository:** https://github.com/sakthi1848/Hospital-Management-System-using-oops-in-Java
 - **Main Source File:** [HospitalApp.java](https://github.com/sakthi1848/Hospital-Management-System-using-oops-in-Java/blob/main/HospitalApp.java)
 - **Author Profile:** https://github.com/sakthi1848
@@ -19,11 +20,16 @@ A menu-driven Java console application for adding, viewing, searching, updating,
 | # | File | Language | Description |
 | --- | --- | --- | --- |
 | 1 | [HospitalApp.java](https://github.com/sakthi1848/Hospital-Management-System-using-oops-in-Java/blob/main/HospitalApp.java) | Java | Patient class and menu-driven HospitalApp controller |
+| 2 | [index.html](https://github.com/sakthi1848/Hospital-Management-System-using-oops-in-Java/blob/main/index.html) | HTML5 / CSS3 / JS | Interactive browser demo & simulator |
 
 ## 🛠️ Repository Structure
 
 ```text
 Hospital-Management-System-using-oops-in-Java/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── index.html
 ├── HospitalApp.java
 └── README.md
 ```
@@ -42,6 +48,11 @@ java HospitalApp
 - Java
 - OOP
 - ArrayList
+
+## ⚙️ Deployment
+
+- **Entry Point (`index.html`):** Interactive web simulation served at https://sakthi1848.github.io/Hospital-Management-System-using-oops-in-Java/
+- **GitHub Pages Workflow (`.github/workflows/deploy.yml`):** Automatically deploys the static web demo to GitHub Pages on every push to `main`.
 
 ## 👤 Author
 
