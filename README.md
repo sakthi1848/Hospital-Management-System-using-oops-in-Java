@@ -7,7 +7,6 @@ A menu-driven Java console application for adding, viewing, searching, updating,
 - **Repository:** https://github.com/sakthi1848/Hospital-Management-System-using-oops-in-Java
 - **Main Source File:** [HospitalApp.java](https://github.com/sakthi1848/Hospital-Management-System-using-oops-in-Java/blob/main/HospitalApp.java)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -48,5 +47,4 @@ java HospitalApp
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
